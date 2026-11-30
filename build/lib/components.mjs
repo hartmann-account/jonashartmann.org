@@ -83,6 +83,17 @@ ${works.map((w) => raw("      " + pubItemHTML(w) + "\n"))}    </ol>
 `;
 }
 
+/* Boxen: verlinkte Kaesten als Uebersicht ueber die Bereiche der Seite. */
+export function cards(items) {
+  return html`    <ul class="cards">
+${items.map((c) => html`      <li class="card">
+        <p class="card__title"><a href="${c.href}">${c.title}</a></p>
+        <p class="card__desc">${c.desc}</p>
+      </li>
+`)}    </ul>
+`;
+}
+
 export function figures(items) {
   return html`    <div class="figures">
 ${items.map(

@@ -23,7 +23,7 @@ const count = (s, re) => (s.match(re) ?? []).length;
 
 // 1. Vollstaendig ohne JavaScript; Skripte nur JSON-LD (Home) und ORCID (Research).
 check(count(html["research.html"], /class="pub"/g) === orcid.works.length, `research: ${orcid.works.length} Publikationen erwartet`);
-check(count(html["index.html"], /class="pub"/g) === 3, "index: 3 Publikationen erwartet");
+check(count(html["index.html"], /class="pub"/g) === 0, "index: keine Publikationen erwartet");
 for (const [f, s] of Object.entries(html)) {
   const scripts = s.match(/<script\b[^>]*>/g) ?? [];
   const allowed = scripts.every((t) =>

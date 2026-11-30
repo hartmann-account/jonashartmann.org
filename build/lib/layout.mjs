@@ -15,7 +15,6 @@ const NAV = [
   { href: "/work", label: "Work" },
   { href: "/research", label: "Research" },
   { href: "/about", label: "About" },
-  { href: "/cv", label: "CV" },
 ];
 
 export function page({ path, title, description, body, head = "", noindex = false, year, orcidUrl }) {
