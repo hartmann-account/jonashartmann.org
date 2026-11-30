@@ -1,0 +1,5 @@
+# Schriften und Bilder aendern sich nur mit neuem Dateinamen.
+/fonts/*
+  Cache-Control: public, max-age=604800
+/assets/*
+  Cache-Control: public, max-age=604800
