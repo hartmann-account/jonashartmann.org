@@ -44,9 +44,9 @@ export default function home({ record, works }) {
     head: raw(`<script type="application/ld+json">${JSON.stringify(person).replace(/</g, "\\u003c")}</script>`),
     body: [
       intro({
-        title: html`<span class="claim">Create <span class="arrow">→</span> Structure <span class="arrow">→</span> Professionalize <span class="arrow">→</span> Automate</span>`,
+        title: "Personal website",
         lead: "Advisor, Creator, Investor, Researcher, Zug, Switzerland",
-        media: { src: "/assets/lego-workshop.jpg", alt: "Jonas Hartmann building a model during a workshop", width: 1050, height: 1400 },
+        media: { src: "/assets/jonas-hartmann-headshot.jpg", alt: "Portrait of Jonas Hartmann", width: 1050, height: 1050 },
         paragraphs: [
           "Over the past decade, my work has spanned creating, corporate advisory, technology and family governance — building companies and digital systems, advising institutions on transformation and risk, and developing a research focus on finance, law and family enterprise.",
         ],
@@ -57,6 +57,7 @@ export default function home({ record, works }) {
         num: "01",
         body: [
           p("Since 2016 I have been self-employed and entrepreneurial. Alongside, I have repeatedly taken on employed roles, and completed training, internships and studies — across the most diverse fields."),
+          p(html`And I have always followed the same framework: Create <span class="arrow">→</span> Structure <span class="arrow">→</span> Professionalize <span class="arrow">→</span> Automate.`),
           p("These competences developed in parallel, and each informs the others: advising is sharper for having built, investing is more disciplined for having advised, and the research is grounded in both."),
           entries(areas, { level: "h3" }),
         ],
