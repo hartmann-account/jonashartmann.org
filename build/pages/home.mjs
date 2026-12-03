@@ -44,10 +44,11 @@ export default function home({ record, works }) {
     head: raw(`<script type="application/ld+json">${JSON.stringify(person).replace(/</g, "\\u003c")}</script>`),
     body: [
       intro({
-        title: "Personal website",
+        title: "Personal Website",
         lead: "Advisor, Creator, Investor, Researcher, Zug, Switzerland",
         media: { src: "/assets/jonas-hartmann-headshot.jpg", alt: "Portrait of Jonas Hartmann", width: 1050, height: 1050 },
         paragraphs: [
+          "Already in my early years, I started executing my own projects — developing a diverse range of skills and feeding my hunger for solving problems.",
           "Over the past decade, my work has spanned creating, corporate advisory, technology and family governance — building companies and digital systems, advising institutions on transformation and risk, and developing a research focus on finance, law and family enterprise.",
         ],
       }),
