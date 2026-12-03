@@ -141,6 +141,7 @@ a:hover { color: var(--link-hover); text-decoration-color: var(--link-hover); }
 .site-header__name { display: inline-block; padding-block: var(--s-2); font-family: var(--font-serif);
   font-size: var(--fs-brand); font-weight: var(--fw-semibold); letter-spacing: var(--tr-heading);
   color: var(--masthead-text); }
+.site-header__name .initial { font-size: var(--fs-heading); }
 .site-header__name:hover { color: var(--masthead-text-soft); }
 .site-nav ul { display: flex; flex-wrap: wrap; column-gap: var(--nav-gap); row-gap: 0; }
 .site-nav a { display: inline-block; padding-block: var(--s-2); font-size: var(--fs-small);
