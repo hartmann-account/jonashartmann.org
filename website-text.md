@@ -1,6 +1,6 @@
 # jonashartmann.org — kompletter Website-Text
 
-Stand: main @ 605527f, generiert 2026-12-03
+Stand: main @ b0e714d, generiert 2026-12-03
 
 > Arbeitsdokument: Texte hier bearbeiten und als Input für Änderungen zurückgeben.
 > v1/ (Archiv) und /kleidung (eigenständige Seite) sind nicht enthalten.
@@ -33,7 +33,7 @@ JONAS HARTMANN
 **Meta-Beschreibung:** Building structures for businesses, families and capital. A decade across creating, corporate advisory, technology and family governance.
 
 
-# JONAS HARTMANN
+# About
 
 Advisor, Creator, Investor and Researcher. Based in Zug, Switzerland
 
