@@ -59,7 +59,7 @@ ${head}
 <a class="skip" href="#content">Skip to content</a>
 <header class="site-header">
   <div class="frame site-header__inner">
-    <a class="site-header__name" href="/"${current("/")}>Personal Website</a>
+    <a class="site-header__name" href="/"${current("/")}>Jonas Hartmann</a>
     <nav class="site-nav" aria-label="Main">
       <ul>
 ${NAV.map((n) => html`        <li><a href="${n.href}"${current(n.href)}>${n.label}</a></li>\n`)}      </ul>

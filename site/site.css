@@ -140,7 +140,7 @@ a:hover { color: var(--link-hover); text-decoration-color: var(--link-hover); }
 .site-header a { text-decoration: none; }
 .site-header__name { display: inline-block; padding-block: var(--s-2); font-family: var(--font-serif);
   font-size: var(--fs-brand); font-weight: var(--fw-semibold); letter-spacing: var(--tr-heading);
-  color: var(--masthead-text); }
+  font-variant-caps: small-caps; color: var(--masthead-text); }
 .site-header__name:hover { color: var(--masthead-text-soft); }
 .site-nav ul { display: flex; flex-wrap: wrap; column-gap: var(--nav-gap); row-gap: 0; }
 .site-nav a { display: inline-block; padding-block: var(--s-2); font-size: var(--fs-small);
@@ -158,6 +158,7 @@ a:hover { color: var(--link-hover); text-decoration-color: var(--link-hover); }
   line-height: var(--lh-display); letter-spacing: var(--tr-display); text-wrap: balance;
   color: var(--masthead-text); }
 .intro h1 em { font-weight: var(--fw-semibold); }
+.smallcaps { font-variant-caps: small-caps; }
 .arrow { font-family: var(--font-sans); font-weight: var(--fw-regular); padding-inline: 0.12em; }
 .masthead .arrow { color: var(--masthead-text-soft); }
 .section__body .arrow { color: var(--text-muted); }
