@@ -48,7 +48,7 @@ export default function home({ record, works }) {
         lead: "Advisor, Creator, Investor, Researcher, Zug, Switzerland",
         media: { src: "/assets/jonas-hartmann-headshot.jpg", alt: "Portrait of Jonas Hartmann", width: 1050, height: 1050 },
         paragraphs: [
-          "Already in my early years, I started executing my own projects — developing a diverse range of skills and feeding my hunger for solving problems.",
+          "Already in my early years, I started executing my own projects while developing a broad range of skills and feeding my hunger for solving problems to create what matters to people.",
           "Over the past decade, my work has spanned creating, corporate advisory, technology and family governance — building companies and digital systems, advising institutions on transformation and risk, and developing a research focus on finance, law and family enterprise.",
         ],
       }),
