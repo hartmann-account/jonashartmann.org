@@ -45,9 +45,10 @@ export default function home({ record, works }) {
     body: [
       intro({
         title: "About",
-        lead: "Advisor, Creator, Investor and Researcher. Based in Zug, Switzerland",
+        lead: "Advisor, Creator, Investor and Researcher.",
         media: { src: "/assets/jonas-hartmann-headshot.jpg", alt: "Portrait of Jonas Hartmann", width: 1050, height: 1050 },
         paragraphs: [
+          "Based in Zug, Switzerland",
           "Already in my early years, I started executing my own projects while developing a broad range of skills and feeding my hunger for solving problems to create what matters to people.",
         ],
       }),

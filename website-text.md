@@ -1,6 +1,6 @@
 # jonashartmann.org — kompletter Website-Text
 
-Stand: main @ b0e714d, generiert 2026-12-03
+Stand: main @ aa4a308, generiert 2026-12-04
 
 > Arbeitsdokument: Texte hier bearbeiten und als Input für Änderungen zurückgeben.
 > v1/ (Archiv) und /kleidung (eigenständige Seite) sind nicht enthalten.
@@ -35,7 +35,9 @@ JONAS HARTMANN
 
 # About
 
-Advisor, Creator, Investor and Researcher. Based in Zug, Switzerland
+Advisor, Creator, Investor and Researcher.
+
+Based in Zug, Switzerland
 
 Already in my early years, I started executing my own projects while developing a broad range of skills and feeding my hunger for solving problems to create what matters to people.
 

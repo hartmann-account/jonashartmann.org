@@ -299,11 +299,9 @@ a:hover { color: var(--link-hover); text-decoration-color: var(--link-hover); }
   .site-footer { margin-top: var(--s-10); }
 }
 
-/* Bewegung: schwebendes Medienfragment + Scroll-Reveals (reines CSS, ohne JS) */
-@keyframes float { from { transform: translateY(-6px); } to { transform: translateY(10px); } }
+/* Bewegung: nur Scroll-Reveals (reines CSS, ohne JS); das Medienfragment im Masthead steht fest */
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: no-preference) {
-  .masthead__media { animation: float 6s ease-in-out infinite alternate; }
   @supports (animation-timeline: view()) {
     .section, .entry, .pub, .pairs__row, .figure, .card {
       animation: rise 0.7s var(--ease) both;
